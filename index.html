@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ClearWay+Fluxo</title>
+    <meta name="description" content="ClearWay Fluxo - Soluções completas em ClearWay Fluxo digital para empresas. Conformidade WCAG, auditorias, desenvolvimento inclusivo e consultoria." />
+    <link rel="stylesheet" href="styles/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+    <!-- ===== BARRA DE ClearWay Fluxo ===== -->
+    <div id="accessibility-bar" class="accessibility-bar" role="region" aria-label="Barra de ClearWay Fluxo">
+        <div class="access-bar-inner">
+            <span class="access-label"><i class="fas fa-universal-access" aria-hidden="true"></i> ClearWay Fluxo</span>
+            <div class="access-controls">
+                <button id="btn-increase-font" class="access-btn" title="Aumentar Fonte" aria-label="Aumentar tamanho da fonte">
+                    <i class="fas fa-plus-circle" aria-hidden="true"></i> <span class="access-btn-text">A+</span>
+                </button>
+                <button id="btn-decrease-font" class="access-btn" title="Diminuir Fonte" aria-label="Diminuir tamanho da fonte">
+                    <i class="fas fa-minus-circle" aria-hidden="true"></i> <span class="access-btn-text">A-</span>
+                </button>
+                <button id="btn-contrast" class="access-btn" title="Alto Contraste" aria-label="Ativar modo de alto contraste">
+                    <i class="fas fa-adjust" aria-hidden="true"></i> <span class="access-btn-text">Alto Contraste</span>
+                </button>
+                <button id="btn-grayscale" class="access-btn" title="Escala de Cinza" aria-label="Ativar modo escala de cinza">
+                    <i class="fas fa-circle" aria-hidden="true"></i> <span class="access-btn-text">Cinza</span>
+                </button>
+                <button id="btn-readable-font" class="access-btn" title="Fonte Legível" aria-label="Alternar para fonte legível">
+                    <i class="fas fa-font" aria-hidden="true"></i> <span class="access-btn-text">Fonte Legível</span>
+                </button>
+                <button id="btn-reset" class="access-btn access-btn-reset" title="Redefinir" aria-label="Redefinir configurações de ClearWay Fluxo">
+                    <i class="fas fa-undo-alt" aria-hidden="true"></i> <span class="access-btn-text">Redefinir</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== HEADER / NAVEGAÇÃO ===== -->
+    <header class="header" id="header" role="banner">
+        <div class="container header-container">
+            <a href="#" class="logo" aria-label="Página inicial ClearWay Fluxo+Tech">
+                <img src="aseets/logo-icon/ChatGPT Image 12 de jun. de 2026, 12_01_28.png" alt="Logotipo ClearWay Fluxo+Tech" class="logo-img" />
+                <span class="logo-text">ClearWay+<span class="logo-highlight"> Fluxo</span></span>
+            </a>
+
+            <nav class="nav" id="nav" role="navigation" aria-label="Navegação principal">
+                <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir menu de navegação">
+                    <span class="hamburger"></span>
+                </button>
+                <ul class="nav-menu" id="nav-menu" role="list">
+                    <li><a href="#home" class="nav-link active">Início</a></li>
+                    <li><a href="#about" class="nav-link">Sobre</a></li>
+                    <li><a href="#services" class="nav-link">Serviços</a></li>
+                    <li><a href="#solutions" class="nav-link">Soluções</a></li>
+                    <li><a href="#contact" class="nav-link">Contato</a></li>
+                </ul>
+            </nav>
+
+            <a href="#contact" class="btn btn-primary header-cta">Solicite um Orçamento</a>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- ===== HERO ===== -->
+        <section id="home" class="hero" aria-label="Seção principal">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="hero-badge">Excelência em ClearWay Fluxo Digital</span>
+                    <h1 class="hero-title">Tornando o Digital <span class="gradient-text">ClearWay Fluxo para Todos</span></h1>
+                    <p class="hero-description">
+                        Somos especialistas em ClearWay Fluxo digital. Auditoria, desenvolvimento e consultoria
+                        para garantir que sua empresa atenda aos padrões WCAG e proporcione uma experiência
+                        inclusiva para todos os usuários.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn btn-primary btn-lg">Solicitar Consultoria</a>
+                        <a href="#services" class="btn btn-outline btn-lg">Nossos Serviços</a>
+                    </div>
+                </div>
+                <div class="hero-visual" aria-hidden="true">
+                    <div class="hero-illustration">
+                        <div class="circle-blob"></div>
+                        <div class="hero-icon-grid">
+                            <div class="h-icon"><i class="fas fa-eye"></i></div>
+                            <div class="h-icon"><i class="fas fa-ear-listen"></i></div>
+                            <div class="h-icon"><i class="fas fa-hand-pointer"></i></div>
+                            <div class="h-icon"><i class="fas fa-brain"></i></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-wave" aria-hidden="true">
+                <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M0 60C240 120 480 120 720 60C960 0 1200 0 1440 60V120H0V60Z" fill="var(--bg-section)"/>
+                </svg>
+            </div>
+        </section>
+
+        <!-- ===== ABOUT ===== -->
+        <section id="about" class="about section" aria-label="Sobre nós">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Quem Somos</span>
+                    <h2 class="section-title">Transformando a Experiência Digital com <span class="gradient-text">Inclusão</span></h2>
+                    <p class="section-subtitle">
+                        Na ClearWay Fluxo, acreditamos que a tecnologia deve ser para todos. Somos uma equipe
+                        multidisciplinar de especialistas em ClearWay Fluxo, UX e desenvolvimento web.
+                    </p>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-card">
+                        <div class="about-icon"><i class="fas fa-bullseye"></i></div>
+                        <h3>Missão</h3>
+                        <p>Eliminar barreiras digitais, promovendo a inclusão através de tecnologia ClearWay Fluxo e inovadora para todas as pessoas.</p>
+                    </div>
+                    <div class="about-card">
+                        <div class="about-icon"><i class="fas fa-eye"></i></div>
+                        <h3>Visão</h3>
+                        <p>Ser referência nacional em ClearWay Fluxo digital, criando um ecossistema web verdadeiramente inclusivo até 2030.</p>
+                    </div>
+                    <div class="about-card">
+                        <div class="about-icon"><i class="fas fa-heart"></i></div>
+                        <h3>Valores</h3>
+                        <p>Inclusão, inovação, ética, transparência e excelência técnica guiam cada projeto que desenvolvemos.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SERVICES ===== -->
+        <section id="services" class="services section" aria-label="Serviços">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Nossos Serviços</span>
+                    <h2 class="section-title">Soluções Completas em <span class="gradient-text">ClearWay Fluxo Digital</span></h2>
+                    <p class="section-subtitle">
+                        Da auditoria à implementação, oferecemos tudo que sua empresa precisa para ser inclusiva.
+                    </p>
+                </div>
+
+                <div class="services-grid">
+                    <article class="service-card" tabindex="0">
+                        <div class="service-icon"><i class="fas fa-search"></i></div>
+                        <h3>Auditoria de ClearWay Fluxo</h3>
+                        <p>Análise completa do seu site ou aplicativo com ferramentas automatizadas e testes manuais especializados.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> Relatório detalhado</li>
+                            <li><i class="fas fa-check"></i> Priorização de correções</li>
+                            <li><i class="fas fa-check"></i> Conformidade WCAG 2.2</li>
+                        </ul>
+                    </article>
+
+            
+                    <article class="service-card" tabindex="0">
+                        <div class="service-icon"><i class="fas fa-graduation-cap"></i></div>
+                        <h3>Treinamento & Capacitação</h3>
+                        <p>Capacitamos sua equipe para criar e manter produtos digitais ClearWay Fluxo e inclusivos.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> Workshops práticos</li>
+                            <li><i class="fas fa-check"></i> Material didático</li>
+                            <li><i class="fas fa-check"></i> Certificação interna</li>
+                        </ul>
+                    </article>
+
+                    <article class="service-card" tabindex="0">
+                        <div class="service-icon"><i class="fas fa-universal-access"></i></div>
+                        <h3>Consultoria Estratégica</h3>
+                        <p>Orientamos sua empresa na jornada de maturidade em ClearWay Fluxo digital.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> Plano de ação</li>
+                            <li><i class="fas fa-check"></i> Adequação LGPD</li>
+                            <li><i class="fas fa-check"></i> Monitoramento contínuo</li>
+                        </ul>
+                    </article>
+
+                    <article class="service-card" tabindex="0">
+                        <div class="service-icon"><i class="fas fa-file-alt"></i></div>
+                        <h3>Documentos ClearWay Fluxo</h3>
+                        <p>Transformamos PDFs, apresentações e documentos em formatos ClearWay Fluxo compatíveis com leitores de tela.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> PDF/UA</li>
+                            <li><i class="fas fa-check"></i> Tags e estrutura</li>
+                            <li><i class="fas fa-check"></i> Descrição de imagens</li>
+                        </ul>
+                    </article>
+
+                    <article class="service-card" tabindex="0">
+                        <div class="service-icon"><i class="fas fa-mobile-alt"></i></div>
+                        <h3>Testes com Usuários</h3>
+                        <p>Testes de usabilidade com pessoas com deficiência para validar a experiência real do seu produto.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> Recrutamento especializado</li>
+                            <li><i class="fas fa-check"></i> Relatório com insights</li>
+                            <li><i class="fas fa-check"></i> Recomendações práticas</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SOLUTIONS / METODOLOGIA ===== -->
+        <section id="solutions" class="solutions section" aria-label="Nossa Metodologia">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Metodologia</span>
+                    <h2 class="section-title">Como <span class="gradient-text">Trabalhamos</span></h2>
+                    <p class="section-subtitle">Um processo estruturado em 4 etapas para garantir resultados excepcionais.</p>
+                </div>
+
+                <div class="steps">
+                    <div class="step">
+                        <div class="step-number" aria-hidden="true">01</div>
+                        <div class="step-content">
+                            <h3>Diagnóstico</h3>
+                            <p>Análise aprofundada do seu produto digital com ferramentas automatizadas e avaliação especializada.</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number" aria-hidden="true">02</div>
+                        <div class="step-content">
+                            <h3>Planejamento</h3>
+                            <p>Elaboração de um plano de ação personalizado com prioridades, prazos e recursos necessários.</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number" aria-hidden="true">03</div>
+                        <div class="step-content">
+                            <h3>Implementação</h3>
+                            <p>Execução das correções e adaptações com desenvolvimento ágil e revisões constantes.</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number" aria-hidden="true">04</div>
+                        <div class="step-content">
+                            <h3>Validação & Monitoramento</h3>
+                            <p>Testes finais com usuários reais e monitoramento contínuo para manter a conformidade.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- ===== CONTACT / CTA ===== -->
+        <section id="contact" class="contact section" aria-label="Contato">
+            <div class="container">
+                <div class="contact-wrapper">
+                    <div class="contact-info">
+                        <span class="section-tag">Entre em Contato</span>
+                        <h2 class="section-title">Vamos tornar seu produto <span class="gradient-text">ClearWay Fluxo</span></h2>
+                        <p class="contact-description">
+                            Preencha o formulário e nossa equipe entrará em contato em até 24 horas úteis
+                            para entender suas necessidades e apresentar a melhor solução.
+                        </p>
+
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <i class="fas fa-envelope" aria-hidden="true"></i>
+                                <div>
+                                    <strong>E-mail</strong>
+                                    <span>contato@ClearWay Fluxomaistech.com.br</span>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-phone-alt" aria-hidden="true"></i>
+                                <div>
+                                    <strong>Telefone</strong>
+                                    <span>(11) 99999-8888</span>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                                <div>
+                                    <strong>Endereço</strong>
+                                    <span>Av. Paulista, 1000 - São Paulo, SP</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-social">
+                            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                            <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+
+                    <form class="contact-form" id="contact-form" novalidate aria-label="Formulário de contato">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Nome completo <span aria-hidden="true">*</span></label>
+                                <input type="text" id="name" name="name" placeholder="Seu nome" required aria-required="true" autocomplete="name" />
+                                <span class="form-error" id="name-error" role="alert"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">E-mail <span aria-hidden="true">*</span></label>
+                                <input type="email" id="email" name="email" placeholder="seu@email.com" required aria-required="true" autocomplete="email" />
+                                <span class="form-error" id="email-error" role="alert"></span>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="company">Empresa</label>
+                            <input type="text" id="company" name="company" placeholder="Nome da sua empresa" autocomplete="organization" />
+                        </div>
+                        <div class="form-group">
+                            <label for="service">Serviço de interesse</label>
+                            <select id="service" name="service">
+                                <option value="">Selecione uma opção</option>
+                                <option value="auditoria">Auditoria de ClearWay Fluxo</option>
+                                <option value="desenvolvimento">Desenvolvimento Inclusivo</option>
+                                <option value="treinamento">Treinamento & Capacitação</option>
+                                <option value="consultoria">Consultoria Estratégica</option>
+                                <option value="documentos">Documentos ClearWay Fluxo</option>
+                                <option value="testes">Testes com Usuários</option>
+                                <option value="outro">Outro</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Mensagem <span aria-hidden="true">*</span></label>
+                            <textarea id="message" name="message" rows="5" placeholder="Conte-nos sobre seu projeto..." required aria-required="true"></textarea>
+                            <span class="form-error" id="message-error" role="alert"></span>
+                        </div>
+                        <div class="form-group checkbox-group">
+                            <input type="checkbox" id="consent" name="consent" required aria-required="true" />
+                            <label for="consent">Autorizo o contato e concordo com a <a href="#">Política de Privacidade</a> <span aria-hidden="true">*</span></label>
+                            <span class="form-error" id="consent-error" role="alert"></span>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-lg btn-full">
+                            <span id="submit-text">Enviar Mensagem</span>
+                            <span id="submit-spinner" class="spinner hidden" aria-hidden="true">
+                                <i class="fas fa-circle-notch fa-spin"></i>
+                            </span>
+                        </button>
+                        <p class="form-success hidden" id="form-success" role="status">
+                            <i class="fas fa-check-circle" aria-hidden="true"></i>
+                            Mensagem enviada com sucesso! Entraremos em contato em breve.
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo footer-logo" aria-label="Página inicial ClearWay Fluxo+Tech">
+                        <img src="aseets/logo-icon/ChatGPT Image 12 de jun. de 2026, 12_01_28.png" alt="Logotipo ClearWay Fluxo+Tech" class="logo-img" />
+                        <span class="logo-text">ClearWay+<span class="logo-highlight">  Fluxo</span></span>
+                    </a>
+                    <p>Tornando o digital ClearWay Fluxo para todos. Soluções em ClearWay Fluxo digital para empresas que se importam com inclusão.</p>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Serviços</h3>
+                    <ul>
+                        <li><a href="#">Auditoria</a></li>
+                        <li><a href="#">Desenvolvimento</a></li>
+                        <li><a href="#">Treinamento</a></li>
+                        <li><a href="#">Consultoria</a></li>
+                        <li><a href="#">Documentos ClearWay Fluxo</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Empresa</h3>
+                    <ul>
+                        <li><a href="#about">Sobre Nós</a></li>
+                        <li><a href="#">Carreiras</a></li>
+                        <li><a href="#">Parceiros</a></li>
+                        <li><a href="#">Política de Privacidade</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-newsletter">
+                    <h3>Newsletter</h3>
+                    <p>Receba dicas de ClearWay Fluxo digital no seu e-mail.</p>
+                    <form class="newsletter-form" id="newsletter-form">
+                        <label for="newsletter-email" class="sr-only">Seu melhor e-mail</label>
+                        <input type="email" id="newsletter-email" placeholder="Seu melhor e-mail" required />
+                        <button type="submit" class="btn btn-primary" aria-label="Inscrever-se na newsletter">
+                            <i class="fas fa-paper-plane" aria-hidden="true"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 ClearWay+   Fluxo. Todos os direitos reservados.</p>
+                <p>Feito com <i class="fas fa-heart" aria-hidden="true"></i> pela <span class="gradient-text">inclusão</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== BACK TO TOP ===== -->
+    <button id="back-to-top" class="back-to-top" aria-label="Voltar ao topo da página" title="Voltar ao topo">
+        <i class="fas fa-arrow-up" aria-hidden="true"></i>
+    </button>
+
+    <script src="JS/script.js"></script>
+</body>
+</html>
